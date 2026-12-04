@@ -1,0 +1,21 @@
+PRATHMESH PAWAR
+Full Stack Developer
+
+PROFILE
+Developer focused on building thoughtful digital experiences and dependable
+software across frontend interfaces, backend systems, and data.
+
+SKILLS
+Languages: C, C++, Java, JavaScript
+Frontend: React, HTML, CSS
+Backend: Spring Boot
+Database: MySQL, MongoDB
+Tools: Git, GitHub
+
+EXPERIENCE & EDUCATION
+Replace this sample resume with your current experience, education, and
+project details before sharing your portfolio.
+
+PROFILE LINKS
+GitHub: https://github.com/your-username
+LinkedIn: https://www.linkedin.com/in/your-profile/
